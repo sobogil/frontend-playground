@@ -1,0 +1,18 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Button Component (Emotion) > matches snapshot with all props 1`] = `
+<button
+  class="css-14jk20k"
+  disabled=""
+>
+  Full props test
+</button>
+`;
+
+exports[`Button Component (Emotion) > matches snapshot with default props 1`] = `
+<button
+  class="css-poyc8k"
+>
+  Snapshot test
+</button>
+`;
